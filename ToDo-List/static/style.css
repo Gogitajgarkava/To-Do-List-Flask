@@ -1,0 +1,44 @@
+body { 
+    font-family: Arial, sans-serif; 
+    max-width: 500px; 
+    margin: 50px auto; 
+    padding: 20px; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+}
+h2 { 
+    text-align: center; 
+    color: #333; 
+}
+form { 
+    display: flex; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+}
+input[type="text"] { 
+    flex: 1; 
+    padding: 8px; 
+    font-size: 16px; 
+}
+button { 
+    padding: 8px 15px; 
+    background-color: #28a745; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+}
+ul { 
+    list-style: none; 
+    padding: 0; 
+}
+li { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 10px; 
+    border-bottom: 1px solid #ddd; 
+    align-items: center; 
+}
+.delete-btn { 
+    color: red; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
